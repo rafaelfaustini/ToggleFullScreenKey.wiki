@@ -1,3 +1,5 @@
+**Configuration is only available with ToggleFullScreenKey 2.0+ versions**
+
 After running the mod the first time, you'll notice that a **config.json** file is created automatically. The exact default config is shown below:
 ```json
 {
