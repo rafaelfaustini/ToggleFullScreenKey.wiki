@@ -1,4 +1,3 @@
-# Getting Started
 In this part of the wiki, the installation process is explained, for more details, you can find the '**Install Mods**' section on the [SMAPI Wiki](https://stardewvalleywiki.com/Modding:Player_Guide/Getting_Started)
 
 1. Make sure you have installed [SMAPI](https://stardewvalleywiki.com/Modding:Installing_SMAPI_on_Windows). 
